@@ -93,7 +93,9 @@ O programa passou a anotar o que muda a cada quadro: câmera, ossos, nuvens, bri
 
 ![Filtro de cor](imagens/09_filtro_de_cor.jpg)
 
-O vídeo desse trecho está sendo desenhado e entra aqui quando ficar pronto.
+São 288 quadros, sem nenhuma foto. Clique na imagem para ver o vídeo.
+
+[![Quatro momentos do vídeo](imagens/10_video.jpg)](imagens/video.mp4)
 
 ### O que falta
 
