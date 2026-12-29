@@ -26,7 +26,9 @@ Se deu certo, `C:\Percepcao\teste\a.jpg` fica assim:
 ### Instalar
 
 1. Skyrim Special Edition 1.7.104 com [SKSE64](https://skse.silverlock.org/) e [Address Library](https://www.nexusmods.com/skyrimspecialedition/mods/32444).
-2. Compile o plugin. Precisa do Visual Studio 2022 com C++ e CMake, e do Git:
+2. Baixe o plugin pronto em [Releases](../../../releases) e instale pelo Mod Organizer. Se fizer isso, pule para o passo 4.
+
+   Ou compile você mesmo. Precisa do Visual Studio 2022 com C++ e CMake, e do Git:
    ```powershell
    cd plugin-skyrim
    powershell -ExecutionPolicy Bypass -File baixa_libs.ps1
