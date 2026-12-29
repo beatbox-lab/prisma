@@ -1,0 +1,9 @@
+build/
+vendor/
+*.log
+__pycache__/
+*.dll
+*.exr
+*.npy
+*.bin
+*.dds
