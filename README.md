@@ -1,6 +1,6 @@
-# Percepção
+# PRISMA
 
-*(nome provisório)*
+**P**ercepção por **R**econstrução **I**nterna de **S**imulações, **M**alhas e **A**nimações
 
 Um programa que **lê um jogo 3D por dentro, em números**, e depois **remonta a cena só com esses números**, sem usar nenhuma foto.
 

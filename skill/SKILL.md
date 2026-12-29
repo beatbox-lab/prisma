@@ -1,8 +1,8 @@
 ---
-name: percepcao
+name: prisma
 description: Percebe um jogo 3D por números (visão com distância, tato, corpo, equilíbrio, som, luz, matéria) e refaz a cena só com esses dados. Usar em testes e análises de mods no jogo, antes e depois de cada mudança.
 ---
-# Percepção
+# PRISMA
 
 A foto da tela engana; os números mostram. Use os dois: números para achar defeito, foto e opinião da pessoa para julgar beleza.
 

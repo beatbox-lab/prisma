@@ -1,6 +1,6 @@
 # Formato dos arquivos
 
-Cada leitura é uma pasta `PERCEPCAO/NOME/`. O exemplo mais simples e completo está em [`exemplo/cena_teste.py`](../exemplo/cena_teste.py).
+Cada leitura é uma pasta `PRISMA/NOME/`. O exemplo mais simples e completo está em [`exemplo/cena_teste.py`](../exemplo/cena_teste.py).
 
 ## Convenções
 

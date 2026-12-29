@@ -9,15 +9,15 @@ No PowerShell, dentro da pasta do projeto, ajuste o caminho do Blender:
 ```powershell
 $B = "C:\Program Files\Blender Foundation\Blender 5.2"
 $PY = "$B\5.2\python\bin\python.exe"
-$env:PERCEPCAO = "C:\Percepcao"
+$env:PRISMA = "C:\Prisma"
 $env:PYTHONUTF8 = "1"
 
 & $PY exemplo\cena_teste.py
-& "$B\blender.exe" -b -P ferramentas\gemeo.py -- teste C:\Percepcao\teste\a.exr 640 16
-& $PY ferramentas\acaba.py teste C:\Percepcao\teste\a.exr C:\Percepcao\teste\a.jpg
+& "$B\blender.exe" -b -P ferramentas\gemeo.py -- teste C:\Prisma\teste\a.exr 640 16
+& $PY ferramentas\acaba.py teste C:\Prisma\teste\a.exr C:\Prisma\teste\a.jpg
 ```
 
-Se deu certo, `C:\Percepcao\teste\a.jpg` fica assim:
+Se deu certo, `C:\Prisma\teste\a.jpg` fica assim:
 
 ![Exemplo](../imagens/exemplo.jpg)
 
@@ -35,8 +35,8 @@ Se deu certo, `C:\Percepcao\teste\a.jpg` fica assim:
    powershell -ExecutionPolicy Bypass -File compila.ps1
    ```
    Deu certo se aparecer `saida 0`.
-3. Copie `build\Percepcao.dll` para `Data\SKSE\Plugins\` (ou crie um mod no Mod Organizer com essa pasta).
-4. Se quiser outra pasta de saída, copie também o `Percepcao.ini`, mude a linha `pasta=` e use o mesmo caminho na variável `PERCEPCAO`.
+3. Copie `build\Prisma.dll` para `Data\SKSE\Plugins\` (ou crie um mod no Mod Organizer com essa pasta).
+4. Se quiser outra pasta de saída, copie também o `Prisma.ini`, mude a linha `pasta=` e use o mesmo caminho na variável `PRISMA`.
 
 ### Dar ordens
 
@@ -76,9 +76,9 @@ Uma leitura de `materia` ocupa de 90 a 640 MB.
 ### Montar uma imagem
 
 ```powershell
-& "$B\blender.exe" -b -P ferramentas\gemeo.py -- cena1 C:\Percepcao\cena1\a.exr 1920 40
-& $PY ferramentas\acaba.py cena1 C:\Percepcao\cena1\a.exr C:\Percepcao\cena1\a.jpg
-& $PY ferramentas\gemeo_compara.py cena1 C:\Percepcao\cena1\a.jpg C:\Percepcao\cena1\comparacao.jpg
+& "$B\blender.exe" -b -P ferramentas\gemeo.py -- cena1 C:\Prisma\cena1\a.exr 1920 40
+& $PY ferramentas\acaba.py cena1 C:\Prisma\cena1\a.exr C:\Prisma\cena1\a.jpg
+& $PY ferramentas\gemeo_compara.py cena1 C:\Prisma\cena1\a.jpg C:\Prisma\cena1\comparacao.jpg
 ```
 
 O último passo só confere: ele põe a montagem e a tela do jogo lado a lado e diz quanto da forma e da luz ficou certo.
@@ -96,16 +96,16 @@ Confira a gravação e desenhe:
 ```powershell
 & $PY ferramentas\cine.py v1
 $env:QPS = "24"; $env:CINE = "0:9999:1:C"
-& "$B\blender.exe" -b -P ferramentas\gemeo.py -- v1 C:\Percepcao\v1\q 960 4
+& "$B\blender.exe" -b -P ferramentas\gemeo.py -- v1 C:\Prisma\v1\q 960 4
 Remove-Item Env:CINE
-& $PY ferramentas\cine_monta.py v1 C:\Percepcao\v1\q
-& "$B\blender.exe" -b -P ferramentas\cine_video.py -- C:\Percepcao\v1\q\png C:\Percepcao\v1\video.mp4 24
+& $PY ferramentas\cine_monta.py v1 C:\Prisma\v1\q
+& "$B\blender.exe" -b -P ferramentas\cine_video.py -- C:\Prisma\v1\q\png C:\Prisma\v1\video.mp4 24
 ```
 
 Demora: 12 segundos de vídeo levaram perto de uma hora. Se parar no meio, repita o comando e ele continua de onde estava.
 
 ## Problemas comuns
 
-- **Sem resposta:** o plugin só atende dentro do jogo, com personagem carregado. Veja `C:\Percepcao\resposta.txt`.
+- **Sem resposta:** o plugin só atende dentro do jogo, com personagem carregado. Veja `C:\Prisma\resposta.txt`.
 - **Falta algo na imagem:** olhe `perdidas` no `materia.json`. É a lista do que ele não entendeu.
 - **Memória cheia:** use `teto` 512 na leitura.

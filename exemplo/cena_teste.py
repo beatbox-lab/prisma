@@ -1,5 +1,5 @@
 # cria uma leitura de mentira (chao, tres blocos e uma placa que brilha), sem nenhum jogo. Mostra o formato minimo.
-# python cena_teste.py  ->  PERCEPCAO/teste/{cena.json,materia.json,formas.bin,cine.bin,tex/0.dds}
+# python cena_teste.py  ->  PRISMA/teste/{cena.json,materia.json,formas.bin,cine.bin,tex/0.dds}
 import os,sys,json,struct,math,numpy as np
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','ferramentas'));from lugar import PASTA
 D=PASTA+'teste/';os.makedirs(D+'tex',exist_ok=True)

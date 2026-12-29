@@ -1,4 +1,4 @@
-// Percepcao: le o jogo por dentro e escreve tudo em numeros. Ordens em PASTA/ordens.txt, resposta em PASTA/resposta.txt
+// Prisma: le o jogo por dentro e escreve tudo em numeros. Ordens em PASTA/ordens.txt, resposta em PASTA/resposta.txt
 #include <windows.h>
 #include <d3d11.h>
 #include <dxgi.h>
@@ -18,8 +18,8 @@
 #pragma comment(lib,"user32.lib")
 using namespace std::literals;
 namespace {
-// pasta de saida: primeira linha "pasta=..." de Data/SKSE/Plugins/Percepcao.ini
-const std::string& raiz(){static const std::string r=[]{std::string p="C:/Percepcao/",l;std::ifstream f("./Data/SKSE/Plugins/Percepcao.ini");while(std::getline(f,l)){if(!l.empty()&&l.back()=='\r')l.pop_back();if(l.starts_with("pasta=")&&l.size()>6){p=l.substr(6);std::replace(p.begin(),p.end(),'\\','/');if(p.back()!='/')p+='/';}}return p;}();return r;}
+// pasta de saida: primeira linha "pasta=..." de Data/SKSE/Plugins/Prisma.ini
+const std::string& raiz(){static const std::string r=[]{std::string p="C:/Prisma/",l;std::ifstream f("./Data/SKSE/Plugins/Prisma.ini");while(std::getline(f,l)){if(!l.empty()&&l.back()=='\r')l.pop_back();if(l.starts_with("pasta=")&&l.size()>6){p=l.substr(6);std::replace(p.begin(),p.end(),'\\','/');if(p.back()!='/')p+='/';}}return p;}();return r;}
 long long agoraMs(){return std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now().time_since_epoch()).count();}
 bool noAr(){const auto p=RE::PlayerCharacter::GetSingleton();const auto c=p?p->GetCharController():nullptr;return c&&c->context.currentState!=RE::hkpCharacterStateType::kOnGround;}
 #include "sentidos.inl"
@@ -62,7 +62,7 @@ void espera(){namespace fs=std::filesystem;std::error_code e;fs::create_director
         diz("FIM");sai.close();}}
 }
 extern "C" __declspec(dllexport) constinit SKSE::PluginVersionData SKSEPlugin_Version=[]{
-    SKSE::PluginVersionData d;d.PluginVersion({1,0,0,0});d.PluginName("Percepcao");d.AuthorName("Percepcao");
+    SKSE::PluginVersionData d;d.PluginVersion({1,0,0,0});d.PluginName("Prisma");d.AuthorName("Prisma");
     d.UsesAddressLibrary();d.UsesNoStructs();d.CompatibleVersions({REL::Version(1,7,104,0)});return d;
 }();
 extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* skse){
